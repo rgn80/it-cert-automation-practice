@@ -18,7 +18,18 @@ def validate_user(username, minlen):
     # Usernames can't begin with a number
     if username[0].isnumeric():
         return False
+
+    # Username can't start with a number, dot, or underscore
+
+    forbidden_start = ['.', '_']
+
+    
+
+    if username[0].isnumeric() or username[0] in forbidden_start:
+
+        return False
+
+        
+
     return True
-
-
 
